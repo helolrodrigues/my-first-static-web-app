@@ -1,0 +1,72 @@
+
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 40px;
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+  }
+
+  h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 20px;
+  }
+
+  h2 {
+    color: #34495e;
+    margin-top: 30px;
+    border-left: 4px solid #34495e;
+    padding-left: 10px;
+  }
+
+  p, P {
+    font-size: 16px;
+    margin-top: 10px;
+  }
+
+  /* Caixa geral do currículo */
+  .container {
+    background: #ffffff;
+    max-width: 800px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+
+
+nav {
+    background-color: #333;
+    padding: 10px;
+  }
+  
+  /* Lista do menu */
+  nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+  }
+  
+  /* Itens do menu */
+  nav ul li {
+    margin-right: 20px;
+  }
+  
+  /* Links do menu */
+  nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 8px 12px;
+    display: block;
+  }
+  
+  /* Efeito ao passar o mouse */
+  nav ul li a:hover {
+    background-color: #444;
+    border-radius: 4px;
+  }
+  
+  
